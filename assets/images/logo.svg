@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#35c6ff"/><stop offset="1" stop-color="#8657ff"/></linearGradient></defs>
+<path d="M8 9h12l16 18L52 9h12L42 34l22 21H52L36 39 20 55H8l22-21L8 9z" fill="url(#g)"/>
+<text x="76" y="43" font-family="Arial,sans-serif" font-size="31" font-weight="800" letter-spacing="2" fill="#f7f8ff">LYTUS</text>
+</svg>
